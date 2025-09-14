@@ -1,0 +1,20 @@
+C:\Users\User\source\repos\ImageEditor\ImageEditor\bin\Debug\ImageEditor.exe.config
+C:\Users\User\source\repos\ImageEditor\ImageEditor\bin\Debug\ImageEditor.exe
+C:\Users\User\source\repos\ImageEditor\ImageEditor\bin\Debug\ImageEditor.pdb
+C:\Users\User\source\repos\ImageEditor\ImageEditor\obj\Debug\ImageEditor.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\ImageEditor\ImageEditor\obj\Debug\ImageEditor.MainForm.resources
+C:\Users\User\source\repos\ImageEditor\ImageEditor\obj\Debug\ImageEditor.Properties.Resources.resources
+C:\Users\User\source\repos\ImageEditor\ImageEditor\obj\Debug\ImageEditor.csproj.GenerateResource.cache
+C:\Users\User\source\repos\ImageEditor\ImageEditor\obj\Debug\ImageEditor.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ImageEditor\ImageEditor\obj\Debug\ImageEditor.exe
+C:\Users\User\source\repos\ImageEditor\ImageEditor\obj\Debug\ImageEditor.pdb
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\bin\Debug\ImageEditor.exe.config
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\bin\Debug\ImageEditor.exe
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\bin\Debug\ImageEditor.pdb
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\obj\Debug\ImageEditor.csproj.AssemblyReference.cache
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\obj\Debug\ImageEditor.MainForm.resources
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\obj\Debug\ImageEditor.Properties.Resources.resources
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\obj\Debug\ImageEditor.csproj.GenerateResource.cache
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\obj\Debug\ImageEditor.csproj.CoreCompileInputs.cache
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\obj\Debug\ImageEditor.exe
+C:\Users\germa\OneDrive\Рабочий стол\ImageEditor\ImageEditor\obj\Debug\ImageEditor.pdb
